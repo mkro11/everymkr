@@ -4,6 +4,10 @@
   <img src="assets/everymkr-banner.png" alt="EveryMkr — Send your agent to the factory" width="720" />
 </p>
 
+<p align="center">
+  <a href="https://glama.ai/mcp/connectors/com.everymkr/mcp"><img src="https://glama.ai/mcp/connectors/com.everymkr/mcp/badges/score.svg" alt="EveryMkr MCP connector" /></a>
+</p>
+
 **EveryMkr** gives AI agents direct access to normalized custom manufacturing specifications, deterministic artwork and CAD preflight checks, and neutral factory-direct price comparisons — over remote **Streamable HTTP MCP**, with **no account or API key required**.
 
 Covers apparel, headwear, drinkware, stickers and labels, fine-art and photo prints, books and tabletop games, custom corrugated packaging, laser-cut and CNC metal parts, PCBs, and 3D printing (`FDM`, `SLA`, `MJF`, `DMLS`).
