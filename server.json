@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.everymkr/mcp",
+  "title": "EveryMkr \u2014 Custom Manufacturing Specs & Quotes",
+  "description": "Search custom manufacturing blanks, load print/CAD specs, preflight files, and compare quotes.",
+  "version": "1.1.0",
+  "websiteUrl": "https://everymkr.com",
+  "repository": {
+    "url": "https://github.com/mkro11/everymkr",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/mkro11/everymkr/main/assets/everymkr-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "2048x2048"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/mkro11/everymkr/main/assets/everymkr-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.everymkr.com/mcp"
+    }
+  ]
+}
